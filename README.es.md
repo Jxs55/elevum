@@ -6,7 +6,7 @@ Skill de código abierto para agentes de desarrollo: landings, portfolios y expe
 
 ## Instalación
 
-Tras la primera publicación, desde tu proyecto ejecuta:
+Desde tu proyecto ejecuta:
 
 ```bash
 npx skills add Jxs55/elevum --skill elevum
@@ -16,7 +16,17 @@ Elige tu agente o indica `-a codex` o `-a claude-code`. También puedes copiar t
 
 ## Uso
 
-> Usa elevum para mejorar esta landing. Conserva la funcionalidad y los elementos aprobados. Diseña primero la composición estática, después el movimiento, y verifica el resultado real en desktop y móvil.
+> Usa Elevum para rediseñar esta landing sección por sección. Primero pregúntame por la identidad creativa. Conserva la funcionalidad, presenta tres alternativas por sección, espera mi selección y aprobación, implementa únicamente lo aprobado y documenta las decisiones y las pruebas.
+
+Para una web nueva o un rediseño completo, el modo colaborativo es el predeterminado:
+
+1. Acordar identidad: paleta, tipografía, protagonista visual o motivo recurrente, materiales, sizing y movimiento.
+2. Aprobar el mapa de secciones y su propósito, sin construir toda la página.
+3. Explorar tres propuestas por sección, seleccionar y refinar una, aprobar el diseño.
+4. Implementar solo esa sección, auditar el render y solicitar aceptación antes de avanzar.
+5. Integrar secciones aprobadas, validar la experiencia y mantener un diario creativo.
+
+La planificación no autoriza editar código. El modo autónomo requiere delegación explícita; las críticas y ajustes pequeños mantienen un flujo ligero. Consulta la [guía de uso en inglés](docs/usage.md) y la [guía en español](docs/guide.es.md).
 
 La skill incluye nueve fases adaptativas, protocolo anti-slop, biblioteca de patrones, controles de calidad, plantillas y auditoría visual opcional. Los [ejemplos](examples/README.md) son briefs, no resultados reales. Los benchmarks están pendientes: [protocolo](examples/benchmark.md).
 

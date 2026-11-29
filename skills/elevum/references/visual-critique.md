@@ -16,3 +16,6 @@ Compare against selected relevant references for principles, not appearance: hie
 
 ## Detail checks
 For relevant changes, sample actual spacing, control sizing, alignment and repeated variants against tokens. Review interactive state coverage, keyboard/touch equivalents, feedback timing and reduced motion. Identify forced layouts or effects and record intentional exceptions. Verify specialist sources consulted and note any unavailable guidance. Use [design system](design-system.md), [microinteractions](microinteractions.md) and [skill discovery](skill-discovery.md).
+
+## Section acceptance
+Compare the actual active-section render with its approved specification. Record defects, tests, unresolved issues and evidence in the section decision log. Request user acceptance before advancing in collaborative mode; final integration audits cross-section consistency and transitions without reopening accepted designs unnecessarily.

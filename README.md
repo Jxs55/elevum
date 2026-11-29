@@ -11,6 +11,8 @@ Turn generic AI-generated websites into intentional, recognizable experiences wi
 ## What it does
 
 - Adaptive art direction, typography, composition, brand-specific materials and an anti-slop protocol.
+- Collaborative creative foundation: palette, typography, signature visual entity and brand language.
+- Section-by-section workflow: three concepts, human selection, design approval, implementation and review.
 - Nine phases from discovery to refinement, scaled to the task.
 - Storyboards and meaningful motion; no mandatory GSAP, 3D or parallax.
 - Preservation of existing systems, progressive enhancement and evidence-based quality gates.
@@ -20,7 +22,7 @@ Turn generic AI-generated websites into intentional, recognizable experiences wi
 
 ## Install
 
-After the first push, run from the project you want to improve:
+Run from the project you want to improve:
 
 ```bash
 npx skills add Jxs55/elevum --skill elevum
@@ -39,7 +41,17 @@ For a local checkout, run `npx skills add /path/to/this/repository --skill elevu
 
 Ask your coding agent in your preferred language, for example:
 
-> Use elevum to redesign this landing page. Preserve the current routes, content, brand and features. Explore a distinctive direction, build the static composition first, then add purposeful motion. Verify desktop/mobile and report real evidence and remaining issues.
+> Use elevum to redesign this landing page, section by section. Start by asking me about the creative foundation. Preserve functionality. Propose three directions for each section and wait for my selection and approval before implementing. Keep a decision journal and verify the actual result before we move on.
+
+### How the collaboration works
+
+1. **Creative foundation:** confirm goals, palette, typography, visual protagonist or recurring motif, materials, spacing and motion language.
+2. **Website architecture:** agree on section order and story; do not implement the whole page yet.
+3. **One section at a time:** explore three distinct designs within the approved identity, select one, refine it and approve the specification.
+4. **Build and review:** implement only the approved section; audit actual renders and get acceptance before continuing.
+5. **Integrate and validate:** connect approved sections, check responsiveness, accessibility, performance and consistency; keep a traceable journal.
+
+For a new site or full redesign, collaboration is the default. A full-page redesign request is not permission to skip approvals. If you explicitly want the agent to proceed independently, ask for autonomous mode; it still follows the staged workflow and records its decisions. For critique or small edits, use the lighter scope-specific workflow. [Detailed workflow](skills/elevum/references/collaborative-workflow.md) · [Usage guide](docs/usage.md)
 
 For a smaller task:
 
@@ -61,7 +73,7 @@ The installable skill uses English as its canonical language and instructs agent
 
 ## Evidence and status
 
-This is a release candidate for v1.0.0. [Example briefs](examples/README.md) are illustrative, not claimed outputs. No benchmark results, real before/after images, award nominations or cross-agent compatibility results are claimed yet. Use the [benchmark protocol](examples/benchmark.md) to contribute reproducible evaluations. Run `node --test skills/elevum/scripts/visual-audit.test.mjs` for the dependency-free script unit tests; browser integration requires Playwright.
+This is a release candidate for v1.1.0. [Example briefs](examples/README.md) are illustrative, not claimed outputs. No benchmark results, real before/after images, award nominations or cross-agent compatibility results are claimed yet. Use the [benchmark protocol](examples/benchmark.md) to contribute reproducible evaluations. Run `node --test skills/elevum/scripts/visual-audit.test.mjs` for the dependency-free script unit tests; browser integration requires Playwright.
 
 ## Contributing and license
 

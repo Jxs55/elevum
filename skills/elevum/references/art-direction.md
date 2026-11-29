@@ -1,5 +1,7 @@
 # Art direction and project discovery
 
+For broad redesigns and new sites, [the collaborative workflow](collaborative-workflow.md) governs approvals, the global foundation and three alternatives per section.
+
 ## Discovery
 
 Identify who must react and what they should do, the one sentence they should remember, what the brand uniquely owns, real evidence, the first five seconds on desktop and mobile, the moment worth remembering, and what to remove. Gather brand colors, real copy/CTA, fonts (licensed WOFF2 where applicable), source imagery and existing stack. Mark missing assets with dimensions, aspect ratio, crop and intended role. Use owned, licensed, or intentionally original synthetic imagery when suitable; never simulate authentic evidence.
@@ -10,7 +12,7 @@ Before edits, read project instructions, inspect git status without modifying it
 
 ## Research and concepts
 
-Use 3–6 references if the scope warrants and access exists. For each record URL/title, relevant principle (e.g. title baseline interrupted by an image), how it serves this brand, and what not to copy. Do not assume awards or claim research if unavailable. For a broad, unconstrained redesign, propose three distinct concept cards: name, one-sentence idea, direction, typography/palette/material, signature interaction (optional), motion personality, feasibility and risk. Compare identity, audience fit, usability, differentiation and budget. Choose one. These are sketches/briefs, not three implementations.
+Use 3–6 references if the scope warrants and access exists. For each record URL/title, relevant principle (e.g. title baseline interrupted by an image), how it serves this brand, and what not to copy. Do not assume awards or claim research if unavailable. For an unresolved global direction, propose three distinct concept cards: name, one-sentence idea, direction, typography/palette/material, signature interaction (optional), motion personality, feasibility and risk. Compare identity, audience fit, usability, differentiation and budget. Recommend one and obtain confirmation in collaborative mode. These are sketches/briefs, not three implementations. Once the foundation is approved, each new section gets three distinct alternatives within that identity and its own approval gate.
 
 | Direction | Defining language | Suitable for | Risk |
 |---|---|---|---|

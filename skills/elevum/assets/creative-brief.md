@@ -14,3 +14,6 @@
 - Sizing / spacing scale, shared controls and intentional exceptions:
 - Interaction state inventory / motion tokens:
 - Specialist skill discovery, reviewed sources, version / authorization if needed:
+
+- Named visual protagonist or recurring motif / meaning / source / evolution:
+- Approved foundation / approval reference / active section and next gate:
