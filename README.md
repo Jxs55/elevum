@@ -14,7 +14,7 @@ Turn generic AI-generated websites into intentional, recognizable experiences wi
 - Collaborative creative foundation: palette, typography, signature visual entity, its production approach and brand language.
 - Section-by-section workflow: three concepts, human selection, design approval, implementation and review.
 - Nine phases from discovery to refinement, scaled to the task.
-- Storyboards and meaningful motion; no mandatory GSAP, 3D or parallax.
+- Storyboards and meaningful motion: a signature entity's symbolism, narrative states, interactions and optional identity-led opening; no mandatory GSAP, 3D, loader or parallax.
 - Preservation of existing systems, progressive enhancement and evidence-based quality gates.
 - Consistent sizing and spacing, contextual design adaptation, and purposeful microinteractions.
 - Trusted specialist skill discovery for the selected stack, without automatic installation.
@@ -46,9 +46,9 @@ Ask your coding agent in your preferred language, for example:
 ### How the collaboration works
 
 1. **Creative foundation:** confirm goals, palette, typography, visual protagonist or recurring motif, how it will be created and animated (if applicable), materials, spacing and motion language. Compare viable production approaches before committing to an asset or technology.
-2. **Website architecture:** agree on section order and story; do not implement the whole page yet.
+2. **Website architecture:** agree on section order, story and the signature entity's evolving role (or absence); do not implement the whole page yet.
 3. **One section at a time:** explore three distinct designs within the approved identity, select one, refine it and approve the specification.
-4. **Build and review:** implement only the approved section; audit actual renders and get acceptance before continuing.
+4. **Build and review:** prototype complex assets separately, approve static fidelity before motion and integration, implement only the approved section, audit actual renders and get acceptance before continuing.
 5. **Integrate and validate:** connect approved sections, check responsiveness, accessibility, performance and consistency; keep a traceable journal.
 
 For a new site or full redesign, collaboration is the default. A full-page redesign request is not permission to skip approvals. If you explicitly want the agent to proceed independently, ask for autonomous mode; it still follows the staged workflow and records its decisions. For critique or small edits, use the lighter scope-specific workflow. [Detailed workflow](skills/elevum/references/collaborative-workflow.md) · [Usage guide](docs/usage.md)
@@ -56,6 +56,8 @@ For a new site or full redesign, collaboration is the default. A full-page redes
 For a smaller task:
 
 > Critique the current hero using elevum. Do not edit code; identify the three highest-impact visual issues with concrete fixes.
+
+For signature experiences, ask Elevum to define the protagonist's meaning, production approach, motion states and optional opening before coding. See [signature experience](skills/elevum/references/signature-experience.md). Share reproducible skill gaps and proposed improvements with the maintainer; the agent does not silently modify the skill.
 
 ## Repository structure
 
