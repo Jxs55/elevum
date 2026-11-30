@@ -5,7 +5,9 @@
 ```text
 Use Elevum to redesign this website section by section.
 Start with discovery and ask me to approve the global creative foundation:
-color palette, typography, visual protagonist or motif, materials and motion.
+color palette, typography, visual protagonist or motif, its meaning,
+production approach, materials and motion. Define its narrative role,
+signature interactions and whether an opening/loading transition is justified.
 Plan the section map. For each section, propose three distinct directions,
 wait for selection, refine the design and ask for approval before implementing.
 Document decisions and review real rendered evidence before moving on.
@@ -13,6 +15,19 @@ Preserve existing functionality and approved decisions.
 ```
 
 Follow the [collaborative workflow](../skills/elevum/references/collaborative-workflow.md). The agent should stop at each unapproved gate. Typical conversation: approve foundation → approve map → pick hero concept B → request refinement → approve hero design and authorize implementation → review result → accept and request next section. Repeat. User approval can combine adjacent gates when the decision and scope are explicit.
+
+## Signature experience / complex visual asset
+
+```text
+Use Elevum to define our signature visual entity before implementing it.
+Explore its symbolism, original form, production options and narrative role.
+Define entry, idle, hover/activation, transformation and exit as applicable.
+Decide whether a branded opening is justified; keep loading tied to readiness.
+Compare viable techniques and wait for approval. Prototype the static asset,
+then motion, then integration. Review each stage and record evidence and risks.
+```
+
+For a project with no recurring object, use an appropriate visual motif or explicitly record that the pattern is not applicable. See [signature experience](../skills/elevum/references/signature-experience.md). Do not repeat approved questions. Record skill gaps after each section, with examples and a validation plan; report them to the maintainer rather than silently editing the skill.
 
 ## Planning only
 
