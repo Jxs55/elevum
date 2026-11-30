@@ -11,7 +11,7 @@ Turn generic AI-generated websites into intentional, recognizable experiences wi
 ## What it does
 
 - Adaptive art direction, typography, composition, brand-specific materials and an anti-slop protocol.
-- Collaborative creative foundation: palette, typography, signature visual entity and brand language.
+- Collaborative creative foundation: palette, typography, signature visual entity, its production approach and brand language.
 - Section-by-section workflow: three concepts, human selection, design approval, implementation and review.
 - Nine phases from discovery to refinement, scaled to the task.
 - Storyboards and meaningful motion; no mandatory GSAP, 3D or parallax.
@@ -45,7 +45,7 @@ Ask your coding agent in your preferred language, for example:
 
 ### How the collaboration works
 
-1. **Creative foundation:** confirm goals, palette, typography, visual protagonist or recurring motif, materials, spacing and motion language.
+1. **Creative foundation:** confirm goals, palette, typography, visual protagonist or recurring motif, how it will be created and animated (if applicable), materials, spacing and motion language. Compare viable production approaches before committing to an asset or technology.
 2. **Website architecture:** agree on section order and story; do not implement the whole page yet.
 3. **One section at a time:** explore three distinct designs within the approved identity, select one, refine it and approve the specification.
 4. **Build and review:** implement only the approved section; audit actual renders and get acceptance before continuing.
