@@ -28,6 +28,8 @@ Compare feasible production media when undecided, following the collaborative wo
 
 Document the canonical editable asset, delivery files, source/rights, budgets, fallback, prototype results, remaining uncertainties and user approval. Measure representative devices and disclose missing tests.
 
+For static and motion asset refinement, apply [evidence-driven refinement](visual-critique.md#evidence-driven-refinement). Use annotated comparisons and relevant isolated diagnostic views (e.g. silhouette, neutral clay, wireframe, material and final lighting for 3D). Preserve comparable camera conditions and approved strengths; verify required future deformation separately. Do not hide geometry defects with lighting or replace a working asset without a justified need and appropriate approval.
+
 ## 6. Example (illustrative, not a recipe)
 
 Elevum's own landing explored a stone ribbon sculpture whose narrowing ascending turns symbolize refinement. Its proposed motion contrasts rigid material with silk-like movement: a rising tip leads the ribbon, internal accent light reacts to interaction, and a logo-derived opening may hand off to the sculpture. These are design hypotheses, not verified implementation or benchmark results. A different brand should derive its own metaphor, medium and behavior.
