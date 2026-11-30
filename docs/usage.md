@@ -1,5 +1,7 @@
 # Using Elevum
 
+For the complete practical sequence, see [How to get the most out of Elevum](workflow.md). For optional planner/executor/reviewer handoffs, see [model orchestration](orchestration.md).
+
 ## New website or full redesign (default)
 
 ```text
