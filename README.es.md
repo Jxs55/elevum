@@ -30,6 +30,8 @@ La planificación no autoriza editar código. El modo autónomo requiere delegac
 
 La skill incluye nueve fases adaptativas, protocolo anti-slop, biblioteca de patrones, controles de calidad, plantillas y auditoría visual opcional. Los [ejemplos](examples/README.md) son briefs, no resultados reales. Los benchmarks están pendientes: [protocolo](examples/benchmark.md).
 
+Refina con evidencia: señala defectos concretos, aísla dimensiones del diseño, compara antes y después en condiciones equivalentes y conserva lo que funciona. Consulta [crítica visual y refinamiento](skills/elevum/references/visual-critique.md#evidence-driven-refinement).
+
 Registra los aprendizajes generalizables de cada proyecto y sus evidencias para mejorar la skill; no modifiques la skill instalada ni publiques cambios sin autorización. Consulta el [protocolo de experiencia distintiva](skills/elevum/references/signature-experience.md).
 
 ## Publicación y contribuciones

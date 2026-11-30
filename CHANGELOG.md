@@ -1,6 +1,9 @@
 # Changelog
 
-## [Unreleased] — Signature experience
+## [Unreleased] — Signature experience and evidence-driven refinement
+
+- Add four refinement principles: Annotated Visual Critique, Isolated Validation, Visual Regression Control and Refinement over Regeneration. Inspired by the official landing's Sculpture Lab iterations; applicability beyond that project remains to be evaluated.
+- Add controlled comparison guidance, isolated 3D/UI/motion diagnostics, per-issue acceptance and retest evidence, and preservation-first safeguards to the core workflow, audit templates and bilingual usage documentation.
 
 - Require an approved protagonist production plan, including medium, asset rights, fidelity, interaction, fallback and budget.
 - Add a meaning-led signature experience protocol: narrative states, motion score, optional readiness-driven opening, and isolated static/motion prototype gates.

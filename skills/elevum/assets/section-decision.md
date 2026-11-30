@@ -20,6 +20,8 @@
 - Evidence (label concept mockups separately from real renders):
 - Tests actually run / measurements and conditions / limitations:
 - Iterations / feedback / remaining issues:
+- Annotated issue IDs / isolated diagnostics / controlled baseline and after captures / per-issue retests:
+- Strengths preserved / regression checks / justification and approval of any major replacement:
 - Skill feedback (observation / evidence / project-specific or reusable / proposed change / validation plan):
 - Acceptance reference / current gate / next section:
 - Agent / model / skill version / source commit (if known):

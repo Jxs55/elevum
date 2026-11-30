@@ -47,6 +47,19 @@ Preserve our current visual identity. Identify high-impact improvements.
 
 A small edit does not need the full discovery process or three alternatives unless requested.
 
+## Evidence-driven refinement
+
+```text
+Use Elevum to refine this existing section without redesigning it from scratch.
+Preserve the approved identity and working parts. Record the baseline.
+Annotate specific visual issues, isolate relevant design dimensions and diagnose
+root causes. Make targeted corrections and compare before/after under equivalent
+conditions. Retest each issue and report unresolved or untested items.
+Ask before a consequential replacement or change to approved design.
+```
+
+For complex 3D assets, request matched silhouette, clay, wireframe and material/lighting views when useful. For UI, request layout/token and interaction-state checks; for motion, request recordings or traces when available. Annotations and comparisons must come from actual evidence, not invented screenshots. See [evidence-driven refinement](../skills/elevum/references/visual-critique.md#evidence-driven-refinement).
+
 ## Explicit autonomous mode
 
 ```text
