@@ -54,6 +54,8 @@ Ask your coding agent in your preferred language, for example:
 
 For a new site or full redesign, collaboration is the default. A full-page redesign request is not permission to skip approvals. If you explicitly want the agent to proceed independently, ask for autonomous mode; it still follows the staged workflow and records its decisions. For critique or small edits, use the lighter scope-specific workflow. [Detailed workflow](skills/elevum/references/collaborative-workflow.md) · [Usage guide](docs/usage.md)
 
+[Step-by-step workflow](docs/workflow.md) · [Optional model orchestration](docs/orchestration.md)
+
 For a smaller task:
 
 > Critique the current hero using elevum. Do not edit code; identify the three highest-impact visual issues with concrete fixes.

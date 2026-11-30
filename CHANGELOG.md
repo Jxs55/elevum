@@ -9,6 +9,9 @@
 - Add a meaning-led signature experience protocol: narrative states, motion score, optional readiness-driven opening, and isolated static/motion prototype gates.
 - Extend English and Spanish usage documentation and project/section templates.
 - Record reusable skill feedback separately from aesthetic preferences; upstream edits require authorization. Inspired by planning the official Elevum landing, not yet validated in production.
+- Add practical step-by-step workflow in English and Spanish, including optional color allocation, typography selection, logo preservation and complex-asset production.
+- Add bounded iteration and diminishing-returns guidance, explicit provisional gates and deferred polish tracking.
+- Add an agent-neutral implementation handoff template and optional orchestration guide; planning and execution can use different models without bypassing human approvals.
 
 ## [1.1.0] — Release candidate
 
