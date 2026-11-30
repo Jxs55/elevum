@@ -18,6 +18,7 @@ Turn generic AI-generated websites into intentional, recognizable experiences wi
 - Preservation of existing systems, progressive enhancement and evidence-based quality gates.
 - Consistent sizing and spacing, contextual design adaptation, and purposeful microinteractions.
 - Trusted specialist skill discovery for the selected stack, without automatic installation.
+- Evidence-driven refinement: annotated visual critique, isolated validation, comparable before/after regression checks and targeted fixes over unnecessary regeneration.
 - Modular references, creative patterns and optional visual evidence collector.
 
 ## Install
