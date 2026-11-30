@@ -29,6 +29,7 @@ Act as a multidisciplinary studio: strategist → creative director → designer
 | Sizing, layout consistency and contextual exceptions | [Design system](references/design-system.md) |
 | Interactive states and polish | [Microinteractions](references/microinteractions.md) |
 | Specialist skills and official technical sources | [Skill discovery](references/skill-discovery.md) |
+| **Required for signature entities in new sites / broad redesigns:** symbolism, narrative, motion states, opening and prototype gates | [Signature experience](references/signature-experience.md) |
 | Motion, storytelling, stack selection | [Motion](references/motion.md) |
 | Alternative creative techniques | [Creative patterns](references/creative-patterns.md) |
 | Responsive, accessibility, budgets, technical verification | [Engineering](references/engineering.md) |
@@ -48,7 +49,7 @@ Templates: [project foundation and progress](assets/project-foundation.md), [sec
 
 1. **Discovery:** audience, desired action, memorable message, differentiation, real proof, constraints, assets and existing behavior. Define what must stay unchanged.
 2. **Research:** when access is available, gather 3–6 relevant references from websites, editorial, architecture, film or packaging. Record the principle, not a design to copy. Do not invent research.
-3. **Art direction:** establish the global palette, type, named visual entity or other recurring protagonist, concept, materials and motion vocabulary; confirm the foundation. For each section, explore three approaches within it and request selection in collaborative mode.
+3. **Art direction:** establish the global palette, type, named visual entity or other recurring protagonist, concept, materials and motion vocabulary; define and approve the protagonist's production approach (asset source, medium, geometry/materials if applicable, animation strategy, fallback, performance budget and fidelity checks) before detailed section design. Consult the collaborative workflow; never prescribe 3D by default. Define the entity's meaning, narrative role, signature behavior and opening/loader decision when relevant using [signature experience](references/signature-experience.md). Confirm the foundation. For each section, explore three approaches within it and request selection in collaborative mode.
 4. **Visual language:** establish tokens, hierarchy, grid, spacing, type, imagery and states; design the static composition first. Define and audit reusable sizing and layout tokens; document intentional exceptions.
 5. **Storyboard:** approve a high-level map of the whole experience before detailed section design. Specify purpose, focal point, intensity, content and transition intent; finalize transitions with adjacent approved sections. Balance peaks and rest.
 6. **Motion direction:** define motion vocabulary, durations, curves and key transitions. Use interaction only when it helps meaning or experience. Ensure reduced-motion and native navigation alternatives. Map interaction states, including keyboard and touch; discover specialist skills for chosen technologies.
@@ -71,6 +72,6 @@ Do not proceed to costly effects to conceal a weak static composition. Not-appli
 
 ## Delivery
 
-In collaborative mode end each turn at the next unapproved gate. Record approved decisions and the next pending action in a project-local journal when file edits are authorized; otherwise supply a copyable record. Never assume silence is approval.
+In collaborative mode end each turn at the next unapproved gate. Record approved decisions and the next pending action in a project-local journal when file edits are authorized; otherwise supply a copyable record. Never assume silence is approval. At section review, record skill gaps separately from project-specific preferences, with evidence and proposed generalizable fixes; do not modify installed skills or upstream repositories without explicit authorization.
 
 Provide a concise summary of the concept and changes, what was preserved, screenshots or evidence if available, tests actually run, specialist skills/docs consulted or unavailable, measured performance versus targets, and remaining limitations. For a critique, include 2–3 strengths and the three highest-impact issues (or fewer if evidence supports fewer), with specific fixes. Never report an internal score as an Awwwards score; use the evidence-based rubric only when useful. No fabricated proof, no guarantees of awards.

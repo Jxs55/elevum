@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased] — Signature experience
+
+- Require an approved protagonist production plan, including medium, asset rights, fidelity, interaction, fallback and budget.
+- Add a meaning-led signature experience protocol: narrative states, motion score, optional readiness-driven opening, and isolated static/motion prototype gates.
+- Extend English and Spanish usage documentation and project/section templates.
+- Record reusable skill feedback separately from aesthetic preferences; upstream edits require authorization. Inspired by planning the official Elevum landing, not yet validated in production.
+
 ## [1.1.0] — Release candidate
 
 - Default collaborative workflow for new websites and broad redesigns: approved creative foundation, section map, three alternatives per section, design approval, implementation and acceptance.

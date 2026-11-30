@@ -6,6 +6,14 @@
 - Approved palette (hex + semantic roles):
 - Approved typography (families / license / roles / scale):
 - Visual protagonist or recurring motif (name / symbolism / form / materials / source / evolution):
+- Protagonist production options / selected medium and rationale / approval reference:
+- Asset source and rights / editable master / delivery formats / construction and materials:
+- Intended movement and section states / animation ownership / responsive and accessible fallback:
+- Asset performance budget / fidelity acceptance criteria / prototype evidence / unresolved risks:
+- Signature meaning / creative tension / recognition cues / invariant vs evolving traits:
+- Narrative role / entity state or absence per chapter / connection to actual product value:
+- Motion score (entry, idle, interaction, transformation, exit; triggers, timing, arbitration, fallback):
+- Opening/loader decision and rationale / real readiness and handoff / error and reduced-motion paths:
 - Logo / visual language / grid / spacing / sizing:
 - Motion personality / signature interaction / accessibility / performance budget:
 - References and principles / alternatives rejected / rationale:
