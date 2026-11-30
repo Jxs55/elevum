@@ -20,15 +20,17 @@ Elige tu agente o indica `-a codex` o `-a claude-code`. También puedes copiar t
 
 Para una web nueva o un rediseño completo, el modo colaborativo es el predeterminado:
 
-1. Acordar identidad: paleta, tipografía, protagonista visual o motivo recurrente, materiales, sizing y movimiento.
-2. Aprobar el mapa de secciones y su propósito, sin construir toda la página.
+1. Acordar identidad: paleta, tipografía, protagonista visual o motivo recurrente, significado, método de producción, materiales, sizing y movimiento. Comparar alternativas si hay decisiones pendientes.
+2. Aprobar el mapa de secciones, su propósito y la evolución o ausencia intencional del protagonista. Definir interacciones distintivas y si una apertura o pantalla de carga aporta valor.
 3. Explorar tres propuestas por sección, seleccionar y refinar una, aprobar el diseño.
-4. Implementar solo esa sección, auditar el render y solicitar aceptación antes de avanzar.
+4. Prototipar por separado los recursos complejos, validar fidelidad estática antes de animarlos e integrarlos, implementar solo la sección aprobada y solicitar aceptación tras auditar el render.
 5. Integrar secciones aprobadas, validar la experiencia y mantener un diario creativo.
 
 La planificación no autoriza editar código. El modo autónomo requiere delegación explícita; las críticas y ajustes pequeños mantienen un flujo ligero. Consulta la [guía de uso en inglés](docs/usage.md) y la [guía en español](docs/guide.es.md).
 
 La skill incluye nueve fases adaptativas, protocolo anti-slop, biblioteca de patrones, controles de calidad, plantillas y auditoría visual opcional. Los [ejemplos](examples/README.md) son briefs, no resultados reales. Los benchmarks están pendientes: [protocolo](examples/benchmark.md).
+
+Registra los aprendizajes generalizables de cada proyecto y sus evidencias para mejorar la skill; no modifiques la skill instalada ni publiques cambios sin autorización. Consulta el [protocolo de experiencia distintiva](skills/elevum/references/signature-experience.md).
 
 ## Publicación y contribuciones
 
