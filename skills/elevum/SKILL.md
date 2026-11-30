@@ -54,8 +54,8 @@ Templates: [project foundation and progress](assets/project-foundation.md), [sec
 5. **Storyboard:** approve a high-level map of the whole experience before detailed section design. Specify purpose, focal point, intensity, content and transition intent; finalize transitions with adjacent approved sections. Balance peaks and rest.
 6. **Motion direction:** define motion vocabulary, durations, curves and key transitions. Use interaction only when it helps meaning or experience. Ensure reduced-motion and native navigation alternatives. Map interaction states, including keyboard and touch; discover specialist skills for chosen technologies.
 7. **Implementation:** only the active approved section: structure and real content → static composition → motion → detail and optimization. Respect the stack and validate as you go; do not modify approved neighbors without authorization.
-8. **Visual critique:** inspect real renders on representative viewport sizes, compare with relevant references, verify keyboard/touch and performance. Record evidence and actual defects.
-9. **Refinement:** fix highest-impact problems first, rerun affected checks and stop after up to three passes or the user's time budget. Record evidence, report remaining issues and request acceptance of the rendered section before advancing.
+8. **Visual critique:** inspect real renders on representative viewport sizes, compare with relevant references, verify keyboard/touch and performance. Apply [evidence-driven refinement](references/visual-critique.md#evidence-driven-refinement): annotate specific defects, isolate relevant dimensions and record a comparable baseline. Distinguish observations from suspected causes.
+9. **Refinement:** preserve strengths and approved work; fix highest-impact root causes with targeted changes rather than regeneration. Compare equivalent before/after evidence, check visual regressions, rerun affected checks and stop after up to three passes or the user's time budget. Record evidence, report remaining issues and request acceptance of the rendered section before advancing.
 
 ## Quality gates
 
@@ -67,6 +67,7 @@ Templates: [project foundation and progress](assets/project-foundation.md), [sec
 | Motion | Meaningful motion, perceptible control feedback, reversible when scroll-linked, accessible, not forced |
 | Engineering | Existing behavior preserved; no known critical regression; budgets measured or gaps disclosed |
 | Experience | Actual desktop/mobile evidence, clear action, cohesive narrative, prioritized issues resolved or reported |
+| Refinement evidence | For substantial revisions: localized findings, relevant isolated diagnostics, comparable before/after evidence, preserved strengths and per-issue retest results or disclosed limitations |
 
 Do not proceed to costly effects to conceal a weak static composition. Not-applicable gates can be skipped with a reason. For a small edit, apply only the relevant checks.
 
